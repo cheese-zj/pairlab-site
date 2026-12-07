@@ -38,4 +38,6 @@ run_worker_first = [
   "/saki-site/*",
   "/core",
   "/core/*",
+  "/HanToken",
+  "/HanToken/*",
 ]

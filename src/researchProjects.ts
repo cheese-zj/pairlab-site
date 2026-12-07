@@ -225,6 +225,25 @@ export const researchProjects: ResearchProject[] = [
     summary: 'One shared policy that lets independent robots take complementary roles in collaborative manipulation.',
     description: 'CoRE learns collaboration-role experts from pooled multi-task, multi-robot demonstrations, so robots running copies of one policy can collaborate from local observations alone.',
   },
+  {
+    slug: 'hantoken',
+    title: 'HanToken',
+    subtitle: 'Compact Visuomotor Policies for Bimanual Dexterous Imitation',
+    type: 'Dexterous manipulation',
+    theme: 'dexterous',
+    added: '2026-12-07',
+    image: '/hantoken-bottle.webp',
+    hoverVideo: '/media/hover-hantoken.mp4',
+    externalUrl: '/research/hantoken/',
+    externalLabel: 'Visit project site',
+    topics: ['Bimanual dexterous imitation', 'Dexterous manipulation', 'Visuomotor learning'],
+    details: [
+      'HanToken jointly predicts arm and dexterous hand actions from demonstrations. After mirror alignment, both hands share a joint embedding and readout that predicts four-step target angle blocks for each hand joint, while keeping hand, finger and time context.',
+      'Encoding finger identity and kinematic depth aligns joints across hand designs. With its action decoder trained from scratch, HanToken is evaluated across DexJoCo, Bench2Dex and DexJoCo-X, as well as eight real-robot bimanual tasks including hanging cups, scanning a can and ironing a T-shirt.',
+    ],
+    summary: 'Compact visuomotor policies that coordinate two arms and two dexterous hands through shared short joint trajectories.',
+    description: 'HanToken aligns left and right hand joints across fingers, hands and time to learn bimanual dexterous manipulation from limited demonstrations.',
+  },
 ]
 
 /* Orders a visitor can choose on the research page. Ties on the same day

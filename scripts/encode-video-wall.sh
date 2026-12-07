@@ -90,6 +90,16 @@ loop patch-towel "$wall/patch-towel.mp4" 0 14 1.5 0.8 0.5
 remote() {
   loop "$1" "$2" "$3" "$4" 1 "$5" "${6:-0.5}"
 }
+# HanToken: bottle opening is published at 2x; the eight evaluated tasks are 1x.
+remote hantoken-bottle 'https://yananzhou.me/HanToken/media/bottle-hero-2x.mp4' 10.5 9.0 1.6
+loop hantoken-cups 'https://yananzhou.me/HanToken/media/cups-full.mp4' 4.5 12.0 1.5 1.25
+loop hantoken-scan 'https://yananzhou.me/HanToken/media/scan-full.mp4' 18.0 16.0 2 0.8
+loop hantoken-iron 'https://yananzhou.me/HanToken/media/iron-full.mp4' 16.0 18.0 2 1
+loop hantoken-box 'https://yananzhou.me/HanToken/media/box-full.mp4' 32.0 16.0 2 0.75
+loop hantoken-radish 'https://yananzhou.me/HanToken/media/radish-full.mp4' 6.0 18.0 2 1
+loop hantoken-star 'https://yananzhou.me/HanToken/media/star-full.mp4' 24.0 18.0 2 0.8 0.48
+loop hantoken-wipe 'https://yananzhou.me/HanToken/media/wipe-full.mp4' 40.0 18.0 2 1.25 0.45
+loop hantoken-case 'https://yananzhou.me/HanToken/media/case-full.mp4' 36.0 18.0 2 0.8
 # CoRE's box assembly, published at 2x; the loop runs it 1.5x faster again.
 loop core-box 'https://yananzhou.me/core/assets/media/box.mp4' 0 14.5 1.5 1
 remote triman-towelhang 'https://cheese-zj.github.io/trimanpolicy-site/videos/towelhang/primary.mp4' 12.2 9.0 1.6

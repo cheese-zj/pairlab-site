@@ -228,4 +228,5 @@ export const sitemapPaths = [
   '/research/mavp/',
   '/research/saki/',
   '/research/core/',
+  '/research/hantoken/',
 ]

@@ -16,6 +16,7 @@ try {
     ['mavp', '/mavp', 'https://123qwedsa123.github.io'],
     ['saki', '/saki-site', 'https://cheese-zj.github.io'],
     ['core', '/core', 'https://yananzhou.me'],
+    ['hantoken', '/HanToken', 'https://yananzhou.me'],
   ]) {
     const canonical = `https://aus.bot/research/${slug}/`
     const redirect = await worker.fetch(new Request(canonical.slice(0, -1)), env)
@@ -78,7 +79,19 @@ try {
   globalThis.fetch = async () => new Response('Not found', { status: 404 })
   assert.equal((await worker.fetch(new Request('https://aus.bot/research/core/missing.webp'), env)).status, 404)
   assert.equal(await (await worker.fetch(new Request('https://aus.bot/research/preview/core/'), env)).text(), 'asset fallback')
-  console.log('Project proxy checks passed for all eight project sites, including MAVP, SAKI and CoRE video ranges and missing assets.')
+  globalThis.fetch = async (request) => {
+    assert.equal(request.url, 'https://yananzhou.me/HanToken/media/bottle-hero-2x.mp4?v=palm')
+    assert.equal(request.headers.get('Range'), 'bytes=100-199')
+    return new Response('HanToken video chunk', { status: 206, headers: { 'Content-Type': 'video/mp4', 'Content-Range': 'bytes 100-199/3031231' } })
+  }
+  const hantokenVideo = await worker.fetch(new Request('https://aus.bot/research/hantoken/media/bottle-hero-2x.mp4?v=palm', { headers: { Range: 'bytes=100-199' } }), env)
+  assert.equal(hantokenVideo.status, 206)
+  assert.equal(hantokenVideo.headers.get('Content-Range'), 'bytes 100-199/3031231')
+  assert.equal(await hantokenVideo.text(), 'HanToken video chunk')
+  globalThis.fetch = async () => new Response('Not found', { status: 404 })
+  assert.equal((await worker.fetch(new Request('https://aus.bot/research/hantoken/missing.webp'), env)).status, 404)
+  assert.equal(await (await worker.fetch(new Request('https://aus.bot/research/preview/hantoken/'), env)).text(), 'asset fallback')
+  console.log('Project proxy checks passed for all nine project sites, including MAVP, SAKI, CoRE and HanToken video ranges and missing assets.')
 
   // Publications is its own page again: the old 301 to /research is gone.
   for (const path of ['/publications', '/publications/']) {

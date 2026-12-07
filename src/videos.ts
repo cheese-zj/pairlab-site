@@ -46,6 +46,7 @@ export type VideoGroup = {
 const sites = {
   stereopatch: 'https://github.com/YananZHOU5555/stereopatch/releases/download/media-v1/',
   core: 'https://yananzhou.me/core/assets/media/',
+  hantoken: 'https://yananzhou.me/HanToken/media/',
   patch: 'https://yananzhou.me/PATCH/media/offline-cases/',
   saki: 'https://cheese-zj.github.io/saki-site/assets/clips/',
   trimanpolicy: 'https://cheese-zj.github.io/trimanpolicy-site/videos/',
@@ -85,6 +86,21 @@ export const videoGroups: VideoGroup[] = [
       { id: 'mugs-sim-top', title: 'Sim, top view', mark: 'Sim', aspect: 4 / 3, sourceAspect: 4 / 3, area: '2 / 1' },
       { id: 'mugs-sim-left', title: 'Sim, left wrist', mark: 'Sim', aspect: 4 / 3, sourceAspect: 4 / 3, area: '2 / 2' },
       { id: 'mugs-sim-right', title: 'Sim, right wrist', mark: 'Sim', aspect: 4 / 3, sourceAspect: 4 / 3, area: '2 / 3' },
+    ],
+  },
+  {
+    id: 'hantoken',
+    project: 'hantoken',
+    videos: [
+      { id: 'hantoken-bottle', title: 'Open a water bottle', aspect: 1.6, sourceAspect: wide, src: `${sites.hantoken}bottle-hero-2x.mp4`, sourceSpeed: 2 },
+      { id: 'hantoken-cups', title: 'Hang two cups', aspect: 1.25, sourceAspect: wide, src: `${sites.hantoken}cups-full.mp4`, loopSpeed: 1.5 },
+      { id: 'hantoken-scan', title: 'Scan the can', aspect: 0.8, sourceAspect: wide, src: `${sites.hantoken}scan-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-iron', title: 'Iron a T-shirt', aspect: 1, sourceAspect: wide, src: `${sites.hantoken}iron-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-box', title: 'Open the box', aspect: 0.75, sourceAspect: wide, src: `${sites.hantoken}box-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-radish', title: 'Plate the radish', aspect: 1, sourceAspect: wide, src: `${sites.hantoken}radish-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-star', title: 'Draw a star', aspect: 0.8, sourceAspect: wide, src: `${sites.hantoken}star-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-wipe', title: 'Wipe the board', aspect: 1.25, sourceAspect: wide, src: `${sites.hantoken}wipe-full.mp4`, loopSpeed: 2 },
+      { id: 'hantoken-case', title: 'Store the pen', aspect: 0.8, sourceAspect: wide, src: `${sites.hantoken}case-full.mp4`, loopSpeed: 2 },
     ],
   },
   {

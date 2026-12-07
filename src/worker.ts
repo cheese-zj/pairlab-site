@@ -15,6 +15,7 @@ const projectSites = [
   { path: '/research/mavp', sourcePath: '/mavp', legacyPath: '/mavp', origin: 'https://123qwedsa123.github.io' },
   { path: '/research/saki', sourcePath: '/saki-site', legacyPath: '/saki-site', origin: 'https://cheese-zj.github.io' },
   { path: '/research/core', sourcePath: '/core', legacyPath: '/core', origin: 'https://yananzhou.me' },
+  { path: '/research/hantoken', sourcePath: '/HanToken', legacyPath: '/HanToken', origin: 'https://yananzhou.me' },
 ]
 
 const movedPreviewSlugs = [

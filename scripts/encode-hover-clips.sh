@@ -44,7 +44,9 @@ CRF=29 encode hover-patch.mp4 640 -i "$public/patch-towel-rollout.gif"
 CRF=29 encode hover-trimanpolicy.mp4 640 -i "$public/triman-autonomous-hover.gif"
 CRF=29 encode hover-autointervene.mp4 640 -i "$public/autointervene-bag-hover.gif"
 
-# From project sites: CoRE's box-assembly execution, already shown at 2x.
+# From project sites: CoRE's box-assembly execution, already shown at 2x, and
+# HanToken's bottle-opening hero film, already shown at 2x.
 encode hover-core.mp4 960 -ss 4.5 -to 9.5 -i 'https://yananzhou.me/core/assets/media/box.mp4'
+encode hover-hantoken.mp4 960 -ss 12.5 -to 18.5 -i 'https://yananzhou.me/HanToken/media/bottle-hero-2x.mp4'
 
 ls -lh "$media"/hover-*.mp4
