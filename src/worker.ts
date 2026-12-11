@@ -16,6 +16,7 @@ const projectSites = [
   { path: '/research/saki', sourcePath: '/saki-site', legacyPath: '/saki-site', origin: 'https://cheese-zj.github.io' },
   { path: '/research/core', sourcePath: '/core', legacyPath: '/core', origin: 'https://yananzhou.me' },
   { path: '/research/hantoken', sourcePath: '/HanToken', legacyPath: '/HanToken', origin: 'https://yananzhou.me' },
+  { path: '/research/CodeScaff', sourcePath: '/CodeScaff', legacyPath: '/CodeScaff', origin: 'https://123qwedsa123.github.io' },
 ]
 
 const movedPreviewSlugs = [

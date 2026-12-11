@@ -17,6 +17,7 @@ try {
     ['saki', '/saki-site', 'https://cheese-zj.github.io'],
     ['core', '/core', 'https://yananzhou.me'],
     ['hantoken', '/HanToken', 'https://yananzhou.me'],
+    ['CodeScaff', '/CodeScaff', 'https://123qwedsa123.github.io'],
   ]) {
     const canonical = `https://aus.bot/research/${slug}/`
     const redirect = await worker.fetch(new Request(canonical.slice(0, -1)), env)
@@ -91,7 +92,28 @@ try {
   globalThis.fetch = async () => new Response('Not found', { status: 404 })
   assert.equal((await worker.fetch(new Request('https://aus.bot/research/hantoken/missing.webp'), env)).status, 404)
   assert.equal(await (await worker.fetch(new Request('https://aus.bot/research/preview/hantoken/'), env)).text(), 'asset fallback')
-  console.log('Project proxy checks passed for all nine project sites, including MAVP, SAKI, CoRE and HanToken video ranges and missing assets.')
+  // CodeScaff keeps relative scripts, posters and video byte ranges on aus.bot.
+  globalThis.fetch = async (request) => {
+    assert.equal(request.url, 'https://123qwedsa123.github.io/CodeScaff/slip-teacher.mp4?v=materials')
+    assert.equal(request.headers.get('Range'), 'bytes=100-199')
+    return new Response('CodeScaff video chunk', { status: 206, headers: { 'Content-Type': 'video/mp4', 'Content-Range': 'bytes 100-199/5000000' } })
+  }
+  const codescaffVideo = await worker.fetch(new Request('https://aus.bot/research/CodeScaff/slip-teacher.mp4?v=materials', { headers: { Range: 'bytes=100-199' } }), env)
+  assert.equal(codescaffVideo.status, 206)
+  assert.equal(codescaffVideo.headers.get('Content-Range'), 'bytes 100-199/5000000')
+  assert.equal(await codescaffVideo.text(), 'CodeScaff video chunk')
+  globalThis.fetch = async (request) => {
+    assert.equal(request.url, 'https://123qwedsa123.github.io/CodeScaff/views.js?v=materials')
+    assert.equal(request.method, 'HEAD')
+    return new Response(null, { headers: { 'Content-Type': 'application/javascript' } })
+  }
+  const codescaffScript = await worker.fetch(new Request('https://aus.bot/research/CodeScaff/views.js?v=materials', { method: 'HEAD' }), env)
+  assert.equal(codescaffScript.status, 200)
+  assert.equal(codescaffScript.headers.get('Content-Type'), 'application/javascript')
+  globalThis.fetch = async () => new Response('Not found', { status: 404 })
+  assert.equal((await worker.fetch(new Request('https://aus.bot/research/CodeScaff/missing.webp'), env)).status, 404)
+  assert.equal(await (await worker.fetch(new Request('https://aus.bot/research/preview/codescaff/'), env)).text(), 'asset fallback')
+  console.log('Project proxy checks passed for all ten project sites, including CodeScaff redirects, scripts, video ranges and missing assets.')
 
   // Publications is its own page again: the old 301 to /research is gone.
   for (const path of ['/publications', '/publications/']) {

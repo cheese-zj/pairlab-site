@@ -40,4 +40,6 @@ run_worker_first = [
   "/core/*",
   "/HanToken",
   "/HanToken/*",
+  "/CodeScaff",
+  "/CodeScaff/*",
 ]

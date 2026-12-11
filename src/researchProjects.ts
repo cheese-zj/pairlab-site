@@ -253,7 +253,7 @@ export const researchProjects: ResearchProject[] = [
     added: '2026-12-11',
     image: '/codescaff-ring.webp',
     hoverVideo: '/media/wall/codescaff-ring-loop.mp4',
-    externalUrl: 'https://123qwedsa123.github.io/CodeScaff/',
+    externalUrl: '/research/CodeScaff/',
     externalLabel: 'Visit project site',
     topics: ['Visuomotor learning', 'Reinforcement learning', 'Mobile bimanual manipulation'],
     details: [
