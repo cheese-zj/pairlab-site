@@ -244,6 +244,25 @@ export const researchProjects: ResearchProject[] = [
     summary: 'Compact visuomotor policies that coordinate two arms and two dexterous hands through shared short joint trajectories.',
     description: 'HanToken aligns left and right hand joints across fingers, hands and time to learn bimanual dexterous manipulation from limited demonstrations.',
   },
+  {
+    slug: 'codescaff',
+    title: 'CodeScaff',
+    subtitle: 'From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies',
+    type: 'Mobile bimanual learning',
+    theme: 'learning',
+    added: '2026-12-11',
+    image: '/codescaff-ring.webp',
+    hoverVideo: '/media/wall/codescaff-ring-loop.mp4',
+    externalUrl: 'https://123qwedsa123.github.io/CodeScaff/',
+    externalLabel: 'Visit project site',
+    topics: ['Visuomotor learning', 'Reinforcement learning', 'Mobile bimanual manipulation'],
+    details: [
+      'Agent-written or scripted manipulation programs provide seed demonstrations for reinforcement learning. The resulting state-based teacher generates visual rollouts that train an action-chunking visuomotor policy, with iterative DAgger used for further refinement.',
+      'The project website presents ten tasks in simulation and six on the real robot, including ring hanging, pin extraction, insertion, crate flipping, tool hooking and carrying. The real robot uses a vision policy trained entirely in simulation.',
+    ],
+    summary: 'Turning agent-written manipulation programs into closed-loop visuomotor policies.',
+    description: 'CodeScaff combines program-generated demonstrations, reinforcement learning and visual policy distillation for mobile bimanual manipulation.',
+  },
 ]
 
 /* Orders a visitor can choose on the research page. Ties on the same day

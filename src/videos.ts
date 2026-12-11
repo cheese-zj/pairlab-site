@@ -104,6 +104,82 @@ export const videoGroups: VideoGroup[] = [
     ],
   },
   {
+    "id": "codescaff",
+    "project": "codescaff",
+    "videos": [
+      {
+        "id": "codescaff-ring",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Ring Hang (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/ring.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-plug",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Pin Extract (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/plug.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-insert",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Insert (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/insert.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-crate-flip",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Crate Flip (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/crate_flip.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-hook",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Tool Hook (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/hook.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-carry",
+        "aspect": 3.555556,
+        "sourceAspect": 3.555556,
+        "title": "Carry (Sim + Real)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/carry.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-drawer",
+        "aspect": 1.777778,
+        "sourceAspect": 1.777778,
+        "title": "Drawer (Sim)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/drawer.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-knob",
+        "aspect": 1.777778,
+        "sourceAspect": 1.777778,
+        "title": "Knob Turn (Sim)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/knob.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-microwave",
+        "aspect": 1.777778,
+        "sourceAspect": 1.777778,
+        "title": "Microwave (Sim)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/microwave.mp4?v=materials"
+      },
+      {
+        "id": "codescaff-stow",
+        "aspect": 1.777778,
+        "sourceAspect": 1.777778,
+        "title": "Stow (Sim)",
+        "src": "https://raw.githubusercontent.com/123qwedsa123/CodeScaff/media/demos/stow.mp4?v=materials"
+      }
+    ]
+  },
+  {
     id: 'trimanpolicy',
     project: 'trimanpolicy',
     videos: [
